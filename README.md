@@ -23,4 +23,4 @@ Final-year B.Tech student in Artificial Intelligence & Data Science from Madurai
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ## Say hello
-[LinkedIn](https://linkedin.com/in/bhavana-s) · [Email](mailto:bhavanasivanesan@gmail.com)
+[LinkedIn](linkedin.com/in/s-bhavana-sivanesan-096842292) · [Email](mailto:bhavanasivanesan@gmail.com)
