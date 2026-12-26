@@ -8,7 +8,7 @@ Final-year B.Tech student in Artificial Intelligence & Data Science from Madurai
 | Project | What it does | Built with |
 |---|---|---|
 | [Machine Condition Monitoring](https://github.com/bhavana-ss/Machine-Condition-Monitoring) | Classifies machine readings as normal or faulty (sample data) | Python, Pandas, Scikit-learn |
-| Railway Disruption Recovery *(in progress)* | Exploring search control to reduce train conflicts and delays | Python, MAPF-LNS2 |
+| [Railway Disruption Recovery](https://github.com/bemiraiB/railway-disruption-recovery) | Repairs railway timetables after a train breakdown (team project) | Python, C++, MAPF-LNS | 
 | PDF Question Answering | Explores answering questions from PDFs using RAG | Python, FastAPI, Vector DB |
 | Student Management & Analytics | CRUD and validation for student records | Python, SQL |
 
